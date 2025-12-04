@@ -4,7 +4,7 @@
 
 Scope chain is the order in which the scope is searched for a variable.
 
-From function -> outter function -> global scope to search for a variable.
+From function -> outer function -> global scope to search for a variable.
 
 ## Example
 

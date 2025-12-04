@@ -54,7 +54,7 @@ document.getElementById('child')!.addEventListener('click', (e) => {
 # (child -> parent)
 ```
 
-JavaScript capturing: event starts at the document and capturesdown to the target
+JavaScript capturing: event starts at the document and captures down to the target
 
 ```html
 <div id="parent">
@@ -88,7 +88,7 @@ Bubbling	  Target ➔ Top	  addEventListener('click', handler) (default)
 How to stop bubbling?
 
 ```javascript
-e.stopPropagation(); // the event will only effect on that soecific event, not going to bubbling with its parents of events.
+e.stopPropagation(); // the event will only effect on that specific event, not going to bubbling with its parents of events.
 ```
 
 ## event.preventDefault() vs event.stopPropagation()

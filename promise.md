@@ -134,7 +134,7 @@ fetchAllUsers();
 ## 2.4 Macro Task and Micro Task
 
 <!-- 
-  Always remember JavaScript code running sequence is (Same level):
+  Always remember JavaScript code running sequence is (Same level): Sync task (Promise callback fn) -> MicroTask (process.nextTick > Promise.then) -> MarcoTask (setTimeout)
    1. Sync tasks
     eg: new Promise((resolve, reject) => { // sync task
       console.log(5); // inside Promise, the callback function is sync, which means it will be treated as "sync task" run first !!

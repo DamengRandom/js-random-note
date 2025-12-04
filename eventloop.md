@@ -98,7 +98,7 @@ and etc ...
 
 In NodeJS, Web APIs = C++ bindings + Node APIs (eg: `fs`, `http`)
 
-Show code exmaple now:
+Show code example now:
 
 ```js
 console.log("Start");
@@ -115,7 +115,7 @@ console.log("End");
 // Timer done // macrotask which always run after micro-task
 ```
 
-### Running squence between async and await and normal code
+### Running sequence between async and await and normal code
 
 Show code now:
 

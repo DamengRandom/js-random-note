@@ -75,11 +75,11 @@ const numberCalculator = () => {
 const exampleCalculator = numberCalculator(); // can access for numberCalculator function, but no need to access for add, multiply, minus, divide functions
 
 console.log(exampleCalculator.add(10)); // 10
-console.log(exampleCalculator.multiply(10)); // 100 -> according to the order of execution, multiply function's counter varilable is 10 already because of add function execution, so it will be 100
+console.log(exampleCalculator.multiply(10)); // 100 -> according to the order of execution, multiply function's counter variable is 10 already because of add function execution, so it will be 100
 console.log(exampleCalculator.minus(10)); // 90
 console.log(exampleCalculator.divide(10)); // 9
 ```
 
 ### 2.5. Example 5 - Event Handlers
 
-
+<!-- TODO -->

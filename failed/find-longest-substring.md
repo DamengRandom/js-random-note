@@ -3,7 +3,7 @@ function findLongestSubstring(text) {
     let lastSeen = {};
     let left = 0;
     let maxLength = 0;
-    let startIndex = 0; // Start index of the longest substring foun
+    let startIndex = 0; // Start index of the longest substring found
 
     for (let right = 0; right < text.length; right++) {
         let currentChar = text[right];
@@ -24,6 +24,6 @@ function findLongestSubstring(text) {
 
     const longestSubstring = text.substring(startIndex, startIndex + maxLength);
 
-    return { legth: maxLength, text: longestSubstring };
+    return { length: maxLength, text: longestSubstring };
 }
 ```

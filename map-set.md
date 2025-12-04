@@ -18,7 +18,7 @@ baseMap.clear();
 baseMap.set("newPropKey", { propKey: "newValue" });
 baseMap.set("secondPropKey", { secondPropKey: "newValue for second one" });
 const mapArr = Array.from(baseMap);
-const formattedMapArr = Object.fromEntries(mapArr); // conver to { key: value } object format 
+const formattedMapArr = Object.fromEntries(mapArr); // convert to { key: value } object format 
 baseMap.get("newPropKey")
 baseMap.size;
 
