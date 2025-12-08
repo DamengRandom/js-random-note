@@ -35,3 +35,5 @@
       -- Since from now on, all communication will be tracked by token + token expire time (no need username password again)
       -- until, token expired, server needs to regenerate the token + token expire time after user keyin the login credentials in order to re-establish the communication between browser and server
       -- Also implement the refresh token is a better security enhancement
+
+Code example: [code demo](https://github.com/joschan21/modern-booking-system/blob/master/src/lib/auth.ts)
